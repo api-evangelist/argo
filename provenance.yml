@@ -14,6 +14,12 @@ artifacts:
   capabilities/argo-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   collections/argo-applications-api.opencollection.json:
     method: derived
     evidence: openapi/argo-applications-api
@@ -98,6 +104,9 @@ artifacts:
   collections/argo-workflows.postman_collection.json:
     method: derived
     evidence: openapi/argo-workflows
+  data-license/argo-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   examples/argo-application-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -584,7 +593,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -651,6 +660,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   openapi/_original/argo-cd-openapi.yml:
@@ -721,6 +733,9 @@ artifacts:
     evidence: no authorship recorded
   sla/argo-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/argo-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   vocabulary/argo-vocabulary.yaml:
     method: unknown
