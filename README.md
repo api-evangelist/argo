@@ -72,7 +72,7 @@ Argo is a collection of open-source Kubernetes-native tools for workflows, event
 
 Everything profiled for Argo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/argo/](https://apis.io/providers/argo/)** — or go straight to one of the APIs or properties below.
 
-### APIs (14)
+### APIs (25)
 
 - [Argo Events API](https://apis.io/apis/argo/argo-events-api/) — Kubernetes-native API for the Argo Events event-driven automation framework. Exposes CRD-based resources including EventSource, EventBus, and Sensor for…
 - [Argo Rollouts API](https://apis.io/apis/argo/argo-rollouts-api/) — Kubernetes CRD-based API for Argo Rollouts progressive delivery controller. Provides Rollout and AnalysisTemplate resources for managing canary and…
@@ -88,6 +88,17 @@ Everything profiled for Argo is published on APIs.io rather than in this reposit
 - [Argo Workflow Archives API](https://apis.io/apis/argo/argo-workflow-archives-api/) — Operations for accessing archived workflow records
 - [Argo Workflow Templates API](https://apis.io/apis/argo/argo-workflow-templates-api/) — Operations for managing reusable workflow templates
 - [Argo Workflows API](https://apis.io/apis/argo/argo-workflows-api/) — Operations for managing workflow executions
+- [Argo Archived Workflow Service API](https://apis.io/apis/argo/argo-archivedworkflowservice-api/) — The ArchivedWorkflowService API from Argo, for archivedworkflowservice.
+- [Argo Artifact Service API](https://apis.io/apis/argo/argo-artifactservice-api/) — The ArtifactService API from Argo, for artifactservice.
+- [Argo Cluster Workflow Template Service API](https://apis.io/apis/argo/argo-clusterworkflowtemplateservice-api/) — The ClusterWorkflowTemplateService API from Argo, for clusterworkflowtemplateservice.
+- [Argo Cron Workflow Service API](https://apis.io/apis/argo/argo-cronworkflowservice-api/) — The CronWorkflowService API from Argo, for cronworkflowservice.
+- [Argo Event Source Service API](https://apis.io/apis/argo/argo-eventsourceservice-api/) — The EventSourceService API from Argo, for eventsourceservice.
+- [Argo Info Service API](https://apis.io/apis/argo/argo-infoservice-api/) — The InfoService API from Argo, for infoservice.
+- [Argo Sensor Service API](https://apis.io/apis/argo/argo-sensorservice-api/) — The SensorService API from Argo, for sensorservice.
+- [Argo Sync Service API](https://apis.io/apis/argo/argo-syncservice-api/) — The SyncService API from Argo, for syncservice.
+- [Argo Workflow Service API](https://apis.io/apis/argo/argo-workflowservice-api/) — The WorkflowService API from Argo, for workflowservice.
+- [Argo Workflow Template Service API](https://apis.io/apis/argo/argo-workflowtemplateservice-api/) — The WorkflowTemplateService API from Argo, for workflowtemplateservice.
+- [Argo Event Service API](https://apis.io/apis/argo/argo-event-service-api/) — The Event Service API from Argo, for event service.
 
 ### Published properties
 
@@ -112,11 +123,13 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Argo Agentic Access](https://apis.io/agentic-access/argo/argo-agentic-access/)
 
-#### JSON Schema (52)
+#### JSON Schema (77)
 
 The data models the API reads and writes.
 
+- [AppProject](https://apis.io/schemas/argo/argo-app-project/)
 - [Argo CD Application Spec](https://apis.io/schemas/argo/argo-application/)
+- [ApplicationList](https://apis.io/schemas/argo/argo-application-list/)
 - [AppProject](https://apis.io/schemas/argo/argo-cd-app-project/)
 - [Application](https://apis.io/schemas/argo/argo-cd-application/)
 - [ApplicationDestination](https://apis.io/schemas/argo/argo-cd-application-destination/)
@@ -133,15 +146,13 @@ The data models the API reads and writes.
 - [SyncPolicy](https://apis.io/schemas/argo/argo-cd-sync-policy/)
 - [SyncRequest](https://apis.io/schemas/argo/argo-cd-sync-request/)
 - [VersionMessage](https://apis.io/schemas/argo/argo-cd-version-message/)
-- [Argo Rollout Spec](https://apis.io/schemas/argo/argo-rollout/)
-- [Argo Workflow Spec](https://apis.io/schemas/argo/argo-workflow/)
-- [Arguments](https://apis.io/schemas/argo/argo-workflows-arguments/)
-- [Artifact](https://apis.io/schemas/argo/argo-workflows-artifact/)
-- [CronWorkflow](https://apis.io/schemas/argo/argo-workflows-cron-workflow/)
-- [CronWorkflowCreateRequest](https://apis.io/schemas/argo/argo-workflows-cron-workflow-create-request/)
-- [CronWorkflowList](https://apis.io/schemas/argo/argo-workflows-cron-workflow-list/)
-- [CronWorkflowSpec](https://apis.io/schemas/argo/argo-workflows-cron-workflow-spec/)
-- …and 27 more published on APIs.io
+- [Cluster](https://apis.io/schemas/argo/argo-cluster/)
+- [ClusterList](https://apis.io/schemas/argo/argo-cluster-list/)
+- [CronWorkflow](https://apis.io/schemas/argo/argo-cron-workflow/)
+- [CronWorkflowCreateRequest](https://apis.io/schemas/argo/argo-cron-workflow-create-request/)
+- [CronWorkflowList](https://apis.io/schemas/argo/argo-cron-workflow-list/)
+- [CronWorkflowUpdateRequest](https://apis.io/schemas/argo/argo-cron-workflow-update-request/)
+- …and 52 more published on APIs.io
 
 #### JSON Structure (52)
 
@@ -236,12 +247,13 @@ Postman and Open Collection request collections.
 - [Argo Workflows API](https://apis.io/collections/argo/open-argo-workflows/)
 - [Argo CD Applications Workflows API](https://apis.io/collections/argo/open-argo-workflows-api/)
 
-#### Governance rules (3)
+#### Governance rules (4)
 
 Spectral rulesets for the provider's contracts.
 
 - [Argo — asyncapi rules](https://apis.io/rules/argo/argo-asyncapi-spectral-rules/)
 - [Argo — jsonschema rules](https://apis.io/rules/argo/argo-jsonschema-spectral-rules/)
+- [Argo API Rules](https://apis.io/rules/argo/argo-rules/)
 - [Argo API Rules](https://apis.io/rules/argo/argo-spectral-rules/)
 
 #### Security (2)
@@ -274,25 +286,24 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://argoproj.github.io/)
-- [Documentation](https://argoproj.github.io/)
 - [Support](https://github.com/argoproj/argo-workflows/issues)
 - [Blog](https://blog.argoproj.io/)
 - [GitHub](https://github.com/argoproj)
 
 ## API Evangelist rating
 
-**Kin Score 46.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.0** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
 | Contract quality | 63.4 |
 | Contract governance | 27.3 |
-| Operational transparency | 36.8 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 47.6 |
-| Access clarity | 7.9 |
+| Access clarity | 12.8 |
 
-**Agent readiness 24.3** — agent-aware
+**Agent readiness 23.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -305,7 +316,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -317,6 +328,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
 
